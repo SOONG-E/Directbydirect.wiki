@@ -1,5 +1,5 @@
 
-### Project rule
+### Project rule(23.01.18)
 
 1.  폴더 관리  export 당 하나
 2.  css in js 적용하기(styled-components)
